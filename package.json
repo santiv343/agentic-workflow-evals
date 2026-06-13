@@ -29,7 +29,7 @@
     "reviews/",
     "src/",
     "suites/",
-    "profiles/",
+    "profiles/*.example.json",
     "docs/",
     "README.md",
     "LICENSE"
