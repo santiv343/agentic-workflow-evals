@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "claude-local",
+  "command": [
+    "claude",
+    "--print",
+    "--permission-mode",
+    "acceptEdits",
+    "--no-session-persistence",
+    "{prompt}"
+  ],
+  "promptMode": "argument",
+  "timeoutMs": 900000
+}

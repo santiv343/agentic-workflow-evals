@@ -1,0 +1,37 @@
+{
+  "name": "agentic-workflow-evals",
+  "version": "0.1.0",
+  "description": "Provider-neutral behavioral evaluation harness for agentic workflows",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "agentic-eval": "./bin/agentic-eval.js"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "verify": "npm test && npm pack --dry-run"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/santiv343/agentic-workflow-evals.git"
+  },
+  "files": [
+    "bin/",
+    "conditions/",
+    "fixtures/",
+    "reviews/",
+    "src/",
+    "suites/",
+    "profiles/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ]
+}

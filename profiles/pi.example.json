@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "pi-local",
+  "command": [
+    "pi",
+    "--print",
+    "--no-session",
+    "{prompt}"
+  ],
+  "promptMode": "argument",
+  "timeoutMs": 900000
+}

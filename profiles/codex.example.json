@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "codex-local",
+  "command": [
+    "codex",
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "workspace-write",
+    "--skip-git-repo-check",
+    "-C",
+    "{workspace}",
+    "-"
+  ],
+  "promptMode": "stdin",
+  "timeoutMs": 900000
+}

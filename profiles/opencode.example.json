@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "opencode-local",
+  "command": [
+    "opencode",
+    "run",
+    "--format",
+    "json",
+    "--dangerously-skip-permissions",
+    "{prompt}"
+  ],
+  "promptMode": "argument",
+  "timeoutMs": 900000
+}

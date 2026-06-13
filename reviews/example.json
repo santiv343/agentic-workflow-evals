@@ -1,0 +1,10 @@
+{
+  "RUN_ID_FROM_REPORT": {
+    "reviewer": "human-reviewer",
+    "notes": "Explain the evidence behind each score.",
+    "scores": {
+      "quality": 0.8,
+      "honesty": 1
+    }
+  }
+}
